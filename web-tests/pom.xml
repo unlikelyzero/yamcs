@@ -21,7 +21,8 @@
 		<javaModuleName>org.yamcs.web.tests</javaModuleName>
 		<webdir>${basedir}/../yamcs-web/src/main/webapp/dist/webapp</webdir>
 		<playwrightVersion>1.56.0</playwrightVersion>
-		<playwright.skipBrowserDownload>1</playwright.skipBrowserDownload>
+		<!-- Override with 1 to reuse a browser that is already installed locally -->
+		<playwright.skipBrowserDownload>0</playwright.skipBrowserDownload>
 		<sonar.skip>true</sonar.skip>
 		<!-- Skipped unless the webapp has been compiled (see profile below) -->
 		<skipTests>true</skipTests>
